@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./egg-nebula.gif" width="100%" />
-</p>
-
 <h2 align="center">Hi, I'm Kezia Chelsea 👋</h2>
 <p align="center">
   I'm an IE undergrad. I code mostly for homeworks using Python.
