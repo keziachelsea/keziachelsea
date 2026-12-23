@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://apod.nasa.gov/apod/image/0708/egg_hst_big.jpg" alt="Egg Nebula (CRL 2688) — NASA APOD August 5, 2007" width="100%" />
+  <img src="./egg-nebula.jpg" width="10%" />
 </p>
 
 <h2 align="center">Hi, I'm Kezia Chelsea 👋</h2>
@@ -7,7 +7,15 @@
   Industrial Engineering undergrad · Data Science, Robotics &amp; Consulting · Building with Python
 </p>
 
----
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=keziachelsea&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keziachelsea&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
 
 ### About Me
 * 🥚 **Why the Egg Nebula?** NASA's August 5, 2007 Astronomy Picture of the Day (*CRL 2688*) is a reminder that structured shells and concentric layers can hold something luminous inside—plus I genuinely love eggs.
