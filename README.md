@@ -4,7 +4,7 @@
 
 <h2 align="center">Hi, I'm Kezia Chelsea 👋</h2>
 <p align="center">
-  Industrial Engineering undergrad · Data Science, Robotics &amp; Consulting · Building with Python
+  I'm an IE undergrade. I code sometimes for homework, mostly with Python.
 </p>
 
 <h2 align="center">GitHub Statistics</h2>
