@@ -7,7 +7,7 @@
   Industrial Engineering undergrad · Data Science, Robotics &amp; Consulting · Building with Python
 </p>
 
-<h2 align="center">📊 GitHub Statistics</h2>
+<h2 align="center">GitHub Statistics</h2>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=keziachelsea&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
@@ -18,9 +18,9 @@
 </p>
 
 ### About Me
-* 🥚 **I like eggs. A lot.** NASA captured the Egg Nebula on my birthdate as a reminder that structured shells and concentric layers can hold something beautiful inside.
-* 📊 **I want to learn more about:** Robotics, OR, consulting, data science
-* 🐍 **Language &amp; Learning:** Python, and currently learning MATLAB. 
+* **I like eggs. A lot.** NASA captured the Egg Nebula on my birthdate as a reminder that structured shells and concentric layers can hold something beautiful inside.
+* **I want to learn more about:** Robotics, OR, consulting, data science
+* **Language &amp; Learning:** Python, and currently learning MATLAB. 
 
 <h3>Tech Stack</h3>
 
@@ -31,13 +31,7 @@
   <img src="https://img.shields.io/badge/PythonAnywhere-1D9FD7?style=for-the-badge&logo=python&logoColor=white" height="48"/>
 </p>
 
-## 🐍 My Contributions
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/keziachelsea/keziachelsea/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</p>
-
-<h2>🚀 My Projects</h2>
+<h2>My Projects</h2>
 
 - **[IE Universe](https://ie-universe.streamlit.app/)**  
   Industrial Engineering learning platform.
