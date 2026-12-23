@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./egg-nebula.jpg" width="10%" />
+  <img src="./egg-nebula.gif" width="100%" />
 </p>
 
 <h2 align="center">Hi, I'm Kezia Chelsea 👋</h2>
@@ -18,17 +18,44 @@
 </p>
 
 ### About Me
-* 🥚 **Why the Egg Nebula?** NASA's August 5, 2007 Astronomy Picture of the Day (*CRL 2688*) is a reminder that structured shells and concentric layers can hold something luminous inside—plus I genuinely love eggs.
-* 📊 **Data Science &amp; Consulting:** Turning messy operational and tabular data into decision-ready models, optimization runs, and executive visuals.
-* 🤖 **Robotics &amp; Prototyping:** Bridging quantitative modeling, CAD/3D-printed hardware, and control workflows.
-* 🐍 **Language &amp; Learning:** Fluent in **Python**; currently expanding into **MATLAB** for control systems, signal work, and numerical computing.
+* 🥚 **I like eggs. A lot.** NASA captured the Egg Nebula on my birthdate as a reminder that structured shells and concentric layers can hold something beautiful inside.
+* 📊 **I want to learn more about:** Robotics, OR, consulting, data science
+* 🐍 **Language &amp; Learning:** Python, and currently learning MATLAB. 
 
-### Tech Stack
-`Python` `SQL` `GitHub` `PythonAnywhere` `Streamlit` `MATLAB` *(learning)*
+<h3>Tech Stack</h3>
 
-### Featured &amp; Deployed Work
-* **Interactive Apps:** Web tools and visualizers built with **Streamlit** and hosted on **Streamlit Community Cloud** / **PythonAnywhere** (e.g., linear algebra and engineering apps like **VECTORIA** and **IE Universe**).
-* **Hardware &amp; Ventures:** Prototyping and design work across **Hexavia** (including **MINIMOO** and **Holvera**) and educational media via **AnKChor**.
+<p>
+  <img src="https://skillicons.dev/icons?i=python,matlab,mysql,github,figma&perline=8" />
+  <br/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" height="48"/>
+  <img src="https://img.shields.io/badge/PythonAnywhere-1D9FD7?style=for-the-badge&logo=python&logoColor=white" height="48"/>
+</p>
 
-### Connect
-* Check my pinned repositories for reproducible scripts, SQL queries, and Streamlit apps.
+## 🐍 My Contributions
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/keziachelsea/keziachelsea/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</p>
+
+<h2>🚀 My Projects</h2>
+
+- **[IE Universe](https://ie-universe.streamlit.app/)**  
+  Industrial Engineering learning platform.
+
+- **[VECTORIA](https://vectoria-group-8-ie-class-2-linear-algebra.streamlit.app/)**  
+  Interactive linear algebra and vector visualization tool.
+
+- **[HEXAVIA](https://hexavia.pythonanywhere.com/)**  
+  Design engineering venture focused on functional product innovation.
+
+
+<h3>Connect With Me</h3>
+
+<p>
+  <a href="https://www.linkedin.com/in/keziachelsea" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="35"/>
+  </a>
+  <a href="mailto:kezia.tenda12@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35"/>
+  </a>
+</p>
