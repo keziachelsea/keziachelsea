@@ -43,7 +43,7 @@
   Design engineering venture focused on functional product innovation.
 
 
-<h3>Connect With Me</h3>
+<h3>Let's Connect!</h3>
 
 <p>
   <a href="https://www.linkedin.com/in/keziachelsea" target="_blank">
