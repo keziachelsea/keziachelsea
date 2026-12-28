@@ -1,7 +1,9 @@
 <h2 align="center">Hi, I'm Kezia Chelsea 👋</h2>
 <p align="center">
   I'm an IE undergrad. I code mostly for homeworks using Python.
-  Mail: kezia.tenda12@gmail.com
+  <p align = "center">
+    Email: kezia.tenda12@gmail.com 
+</p>
 </p>
 
 
