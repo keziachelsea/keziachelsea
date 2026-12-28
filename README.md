@@ -1,6 +1,7 @@
 <h2 align="center">Hi, I'm Kezia Chelsea 👋</h2>
 <p align="center">
   I'm an IE undergrad. I code mostly for homeworks using Python.
+  Mail: kezia.tenda12@gmail.com
 </p>
 
 
@@ -24,8 +25,5 @@
 <p>
   <a href="https://www.linkedin.com/in/keziachelsea" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="35"/>
-  </a>
-  <a href="mailto:kezia.tenda12@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35"/>
   </a>
 </p>
