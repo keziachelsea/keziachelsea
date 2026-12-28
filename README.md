@@ -6,7 +6,7 @@
 
 ### About Me
 * **I like eggs. A lot.** NASA captured the Egg Nebula on my birthdate so that is probably why.
-* **Interest:** IEOR, robotics, consulting, data science, stats.
+* **Interest:** IE, OR, consulting, data science, stats, robotics.
 * **Language** Python.
 
 <h3>Tech Stack</h3>
