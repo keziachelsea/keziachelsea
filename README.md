@@ -3,15 +3,6 @@
   I'm an IE undergrad. I code mostly for homeworks using Python.
 </p>
 
-<h2 align="center">GitHub Statistics</h2>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=keziachelsea&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keziachelsea&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
 
 ### About Me
 * **I like eggs. A lot.** NASA captured the Egg Nebula on my birthdate so that is probably why.
@@ -26,17 +17,6 @@
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" height="48"/>
   <img src="https://img.shields.io/badge/PythonAnywhere-1D9FD7?style=for-the-badge&logo=python&logoColor=white" height="48"/>
 </p>
-
-<h2>My Projects</h2>
-
-- **[IE Universe](https://ie-universe.streamlit.app/)**  
-  Industrial Engineering learning platform.
-
-- **[VECTORIA](https://vectoria-group-8-ie-class-2-linear-algebra.streamlit.app/)**  
-  Interactive linear algebra and vector visualization tool.
-
-- **[HEXAVIA](https://hexavia.pythonanywhere.com/)**  
-  Design engineering venture focused on functional product innovation.
 
 
 <h3>Let's Connect!</h3>
